@@ -94,6 +94,7 @@ Pilot partners: Booking.com · Canva · Coursera · Expedia · Figma · Spotify 
 - [mcpapp-colorpicker](https://github.com/elbruno/mcpapp-colorpicker) — Color picker with rich UI (.NET).
 - [wordpress-agentic-ui-generator](https://github.com/mnfst/wordpress-agentic-ui-generator) — Convert WordPress sites into MCP Apps.
 - [better-search-console](https://github.com/houtini-ai/better-search-console) — Google Search Console dashboards.
+- [Brif](https://github.com/Goderbug/brif) — Review AI assumptions beside a Codex desktop chat and export decisions as a Markdown brief.
 
 ### Games
 
